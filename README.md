@@ -123,9 +123,7 @@ Successfully solving labs related to
 
 <p>
 
-<a href="https://github.com/Tauseefahmadkhan097">
-<img src=""/>
-</a>
+
 
 <a href="https://www.linkedin.com/in/tauseef-ahmad-khan-575302328/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
