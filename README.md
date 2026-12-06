@@ -16,7 +16,7 @@
 
 🎓 BS Cyber Security Student
 
-🛡️ Passionate about Offensive Security & Ethical Hacking
+🛡️ Passionate about Offensive Security Researchet & Ethical Hacking
 
 🌐 Specializing in Web Application Pentesting
 
