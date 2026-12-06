@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Tauseef Ahmad
 
-### 🛡️ Cybersecurity Student • Web Application Pentester • Bug Bounty Hunter
+### 🛡️ Cybersecurity Student • Web Application Pentester • Bug Bounty Hunter| Offensive Security Researcher
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Offensive+Security+Enthusiast;Web+Application+Pentester;API+Security+Learner;Bug+Bounty+Hunter;Always+Learning+%F0%9F%9A%80" />
 
@@ -16,7 +16,7 @@
 
 🎓 BS Cyber Security Student
 
-🛡️ Passionate about Offensive Security Researchet & Ethical Hacking
+🛡️ Passionate about Offensive Security  & Ethical Hacking
 
 🌐 Specializing in Web Application Pentesting
 
